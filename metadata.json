@@ -1,0 +1,6 @@
+{
+  "name": "Trainiq Wellness",
+  "description": "Official website for Trainiq Wellness - Personalized fitness programming, ACSM-certified coaching, and lifestyle transformation in Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
